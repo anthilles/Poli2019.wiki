@@ -15,10 +15,13 @@
 EPSG3857
 5. Pobieranie danych z AGOL
 6. Dodawanie danych SHP
+* import
+* sprawdzanie układu współrzędnych
+* poprawianie położenia
 7. Dodawanie modeli 3d - na przykładzie sketchup werehouse + obj
 8. CGA
-* CGA - tekstury
-* CGA - roślinność
+* CGA - tekstury [piszemy]
+* CGA - roślinność [używamy istniejące]
 9. DODATKI
 * Woda
 * Prezentacja
@@ -65,15 +68,6 @@ Top -->
 1. import pliku shape
 2. 
 
-### PREZENTACJA
 
 
 
-
-
-Pliki
-1. model sketchup
-2. OSM
-3. shp
-4. fbx projektu
-5. cga
